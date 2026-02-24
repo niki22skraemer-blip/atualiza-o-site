@@ -1,0 +1,262 @@
+/* ===================== AJUSTE LOCAL DO CONTEÚDO ===================== */
+main {
+  margin-top: 70px;
+}
+
+.titulos {
+  font-size: 20px;
+  color: #252733;
+  text-align: center;
+}
+
+/* ===================== SEÇÃO 1 ===================== */
+
+.secao-1 {
+  text-align: center;
+  padding: 30px 20px 80px;
+  background-image: linear-gradient(
+    to bottom right,
+    #23317e,
+    #27498c,
+    #2450a6,
+    #0465bf
+  );
+}
+
+.secao-1 .titulo-1 {
+  max-width: 800px;
+  margin: 0 auto;
+  color: white;
+  font-size: clamp(22px, 4.8vw, 30px);
+  line-height: 1.15;
+}
+
+.secao-1 .subtitulo {
+  max-width: 800px;
+  margin: 12px auto 0;
+  color: white;
+  font-size: clamp(16px, 3.5vw, 20px);
+  line-height: 1.4;
+  font-weight: 300;
+}
+
+/* ===================== SEÇÃO 2 ===================== */
+
+.secao-2 {
+  padding-top: 30px;
+  background: white;
+  margin-top: -45px;
+}
+
+.secao-2 p {
+  padding: 20px;
+  font-size: 20px;
+  text-align: justify;
+  max-width: 800px;
+  margin: 0 auto 60px;
+}
+
+/* ===================== SEÇÃO 3 ===================== */
+
+.secao-3 p {
+  padding: 20px;
+  font-size: 20px;
+  text-align: justify;
+  max-width: 800px;
+  margin: 0 auto 60px;
+}
+
+/* ===================== SEÇÃO 4 ===================== */
+
+.secao-4 .container-balao {
+  padding-top: 30px;
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.secao-4 .balao {
+  padding: 20px;
+  display: flex;
+  width: 220px;
+  height: 150px;
+  background-image: linear-gradient(to top left, #113886, #2157c4, #1c70be);
+  border-radius: 25px;
+  align-items: center;
+  color: white;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.secao-4 .balao:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 10px rgba(51, 65, 90, 0.192);
+}
+
+/* ===================== SEÇÃO 5 ===================== */
+
+.secao-5 {
+  padding-top: 30px;
+}
+
+.secao-5 p {
+  padding: 20px;
+  font-size: 20px;
+  text-align: justify;
+  max-width: 800px;
+  margin: 0 auto 60px;
+}
+
+.secao-5 .carrossel {
+  margin: 60px auto; 
+  width: 90%;
+  overflow: hidden;
+}
+
+.secao-5 .carrossel-track {
+  display: flex;
+  width: max-content;
+  animation: scroll 50s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.secao-5 .carrossel-group {
+  display: flex;
+  gap: 40px;
+}
+
+.secao-5 .card {
+  flex: 0 0 auto;
+  height: 160px;      
+  padding: 10px;
+  text-align: center;
+}
+
+.secao-5 img {
+  max-height: 70px;
+  object-fit: contain;
+  padding: 10px;
+}
+
+
+@media (max-width: 768px) {
+  .secao-5 .carrossel {
+    margin: 40px auto;
+  }
+
+  .secao-5 .carrossel-group {
+    gap: 24px;
+  }
+
+  .secao-5 .card {
+    height: 120px;
+    padding: 8px;
+  }
+
+  .secao-5 img {
+    max-height: 55px;
+    padding: 6px;
+  }
+}
+
+/* ===================== SEÇÃO 6 ===================== */
+
+.secao-6 .fale-conosco {
+
+    padding: 20px;
+    border-radius: 20px;
+    background-color: #2157c4;
+    width: min(520px, 90%);
+    margin: 20px auto; 
+    box-sizing: border-box;
+}
+
+
+.secao-6 .fale-conosco p {
+  color: white;
+  font-size: 30px;
+  text-align: center;
+  font-weight: bolder;
+}
+
+.secao-6 .fale-conosco .contatos {
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  padding: 20px;
+}
+
+.secao-6 .fale-conosco .contatos img {
+  width: 30px;
+  vertical-align: middle;
+}
+
+.secao-6 .fale-conosco .contatos .contato-1,
+.secao-6 .fale-conosco .contatos .contato-2 {
+  vertical-align: middle;
+  justify-content: center;
+  display: flex;
+  gap: 5px;
+}
+
+.secao-6 .fale-conosco .contatos a {
+  text-decoration: none;
+  color: white;
+}
+
+/*==========================MOBILE==========================*/
+
+/* ===================== SEÇÃO 4 - BALÕES (MOBILE: 2 EM 2) ===================== */
+@media (max-width: 600px) {
+
+  .secao-4 .container-balao {
+    display: flex;
+    flex-wrap: wrap;              /* permite quebrar em linhas */
+    justify-content: center;
+    gap: 12px;
+    padding: 20px 12px 0;
+    max-width: 100%;
+  }
+
+  /* 2 por linha (6 balões = 3 linhas) */
+  .secao-4 .balao {
+    width: calc(50% - 6px);       /* <-- garante “dois em dois” */
+    min-width: 0;
+    height: auto;
+    min-height: 190px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 14px;
+    border-radius: 24px;
+    text-align: center;
+  }
+
+  .secao-4 .balao p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.35;
+  }
+}
+
+/* se a tela for MUITO pequena, evita esmagar e coloca 1 por linha */
+@media (max-width: 360px) {
+  .secao-4 .balao { width: 100%; }
+  .secao-4 .balao p { font-size: 13px; }
+}
+

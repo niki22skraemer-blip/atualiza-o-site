@@ -1,0 +1,354 @@
+/* ============================================== CARROSSEL ============================================== */
+
+.carousel-container {
+  display: flex;
+  width: 100%;
+  position: relative;
+  align-items: center;
+}
+
+.carousel {
+  display: flex;
+  width: 100%;
+  flex: 1;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-item {
+  flex: 0 0 100%;
+  width: 100%;
+  height: clamp(220px, 40vw, 500px);
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-container button {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  cursor: pointer;
+  width: 25px;
+  height: 25px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(255, 255, 255, 0.171);
+  color: white;
+  display: grid;
+  place-items: center;
+  transform: translateY(-50%);
+}
+
+.carousel-container button:hover {
+  background: rgba(22, 23, 128, 0.55);
+}
+
+.carousel-container button:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.carousel-container button:first-of-type {
+  left: 10px;
+  transform: translateY(-50%) scaleX(-1);
+}
+
+.carousel-container button:last-of-type {
+  right: 10px;
+}
+
+/* ============================================== SEÇÃO 1 ============================================== */
+
+.secao-1 {
+  display: flex;
+  margin: 40px 0;
+  text-align: center;
+  align-items: center;
+}
+
+.secao-1 .texto h1,
+.secao-1 .texto h2,
+.secao-1 .texto h3{
+  margin: 0;           /* remove afastamento padrão */
+  padding: 0;          /* caso tenha padding-top no título */
+  line-height: 1.15;
+}
+
+.secao-1 .texto{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;            /* controla a distância entre os elementos */
+}
+
+
+.secao-1 .texto p{
+  margin: 0;           /* remove margin-top padrão do <p> */
+  line-height: 1.35;
+}
+
+.secao-1 img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 40px;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+
+  .carousel-container button {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* ============================================== SEÇÃO 2 ============================================== */
+
+.secao-2 {
+  margin-top: 50px;
+}
+
+.secao-2 .titulo {
+  font-size: 25px;
+  color: #252733;
+  text-align: center;
+}
+
+.secao-2 .subtitulos {
+  color: #41464b;
+  font-size: 30px;
+  text-align: center;
+}
+
+.secao-2 .grupo {
+  padding-top: 40px;
+}
+
+.container-baloes {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .container-baloes {
+    flex-direction: row; 
+    align-items: stretch;
+    justify-content: center;
+    gap: 12px;
+  }
+}
+
+.balao {
+  width: 350px;
+  min-width: 280px;
+  min-height: 230px;
+  background-image: linear-gradient(to top left, #113886, #2157c4, #1c70be);
+  display: flex;
+  border-radius: 35px;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+  color: white;
+  padding: 20px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.balao-wrapper {
+    width: calc(50% - 6px);
+    display: flex;
+  }
+
+.balao img {
+  width: 120px;
+}
+
+.balao:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 10px rgba(51, 65, 90, 0.192);
+}
+
+.abas {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.conteudo {
+  font-size: 15px;
+  text-align: center;
+  justify-content: center;
+  margin-left: 10px;
+}
+
+  @media (max-width: 600px){
+  .balao {
+    width: 100%;
+    min-width: 0;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 14px;
+    border-radius: 24px;
+    min-height: 190px;
+  }
+
+   .balao img {
+    width: 72px;
+  }
+
+  .abas {
+    font-size: 14px;
+  }
+
+  .conteudo {
+    font-size: 12px;
+    margin-left: 0;  
+}
+
+.secao-2 .h1 {
+  font-size: 10px;
+  color: #252733;
+  text-align: center;
+}
+
+.subtitulos {
+  color: #41464b;
+  font-size: 25px;
+  text-align: center;
+}
+}
+
+/* ============================================== SEÇÃO 3 ============================================== */
+
+.secao-3 {
+  padding: 40px;
+  background-color: #27498c;
+  margin: 30px 0;
+}
+
+.secao-3 p {
+  text-align: justify;
+  color: white;
+  font-size: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .secao-3 p {
+    font-size: 16px;
+  }
+}
+
+/* ============================================== SEÇÃO 4 ============================================== */
+
+.secao-4 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 50px;
+}
+
+.secao-4 iframe {
+  width: 100%;
+  max-width: 800px;
+  height: 450px;
+  border-radius: 20px;
+}
+
+@media (max-width: 768px) {
+  .secao-4 iframe {
+    height: 220px;
+  }
+}
+
+
+/*========================MOBILE=========================*/
+
+@media (max-width: 768px) {
+  /* CARROSSEL: menor no mobile + sem corte */
+  .carousel-item {
+    height: 200px;
+  }
+
+  .carousel-item img {
+    object-fit: contain;
+  }
+
+  /* SECAO 1: imagem menor e texto ao lado (mobile) */
+  .secao-1 {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    margin: 16px 12px;
+  }
+
+  .secao-1 img {
+    width: clamp(120px, 38vw, 190px);
+    max-width: none;
+    padding: 0;
+    border-radius: 20px;
+  }
+
+  .secao-1 .texto {
+    text-align: left;
+  }
+
+  .secao-1 h1 {
+    font-size: 18px;
+    padding-top: 0;
+    line-height: 1.15;
+  }
+
+  .secao-1 p {
+    font-size: 14px;
+    line-height: 1.35;
+  }
+
+  /* h2/h3 menores */
+  .secao-2 .titulo h2 {
+    font-size: 18px;
+  }
+
+  .secao-2 .subtitulos {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel-item {
+    height: 160px;
+  }
+
+  .secao-1 h1 {
+    font-size: 16px;
+  }
+
+  .secao-1 p {
+    font-size: 13px;
+  }
+}
