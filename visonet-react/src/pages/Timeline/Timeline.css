@@ -3,18 +3,19 @@
 }
 
 .timeline::before {
-    top: 0; /* Issao faz a linha começar no limite superior do container */
+    top: 0; 
 }
 
 .timeline {
     position: relative;
-    padding-top: 0; /* Remove o espaço interno no topo */
+    padding-top: 0; 
 }
 
+/* ================== CONTAINER PRINCIPAL ================== */
 .section-timeline {
-    padding-top: 50vh; /* Substitua os 60px por 50vh. Isso dá o "respiro" inicial */
+    padding-top: 100px; /* Desce a seção para ficar abaixo do menu fixo */
     z-index: 1; 
-    background-color: #2b2986;
+    background-color: white;
     position: relative;
     overflow: hidden; 
 }
@@ -31,27 +32,28 @@
     padding: 0 20px;
     display: flex;
     flex-direction: column;
-    padding-top: 0; /* ZERE este valor para a linha conectar na bolinha */
+    padding-top: 0; /* Zerado para não criar espaço antes do 1992 */
 }
 
 /* ================== LINHAS DE PROGRESSO ================== */
 
 .timeline_progress {
     z-index: 1; 
-    background-color: #ffffff;
+    background-color: rgb(177, 176, 176);
     width: 3px;
-    height: calc(100% - 25px); /* Evita vazar no final */
+    height: calc(100% - 350px);
     position: absolute;
     left: 50px; 
     transform: translateX(-50%);
-    top: 25px; /* A linha agora nasce exatamente na mesma altura da 1ª bolinha */
+    top: 38px;
+    padding-top: 5px;
 }
 
 .timeline_progress-bar {
     z-index: 2;
     background: linear-gradient(to bottom, rgb(40, 57, 204), rgb(44, 161, 216));
-    width: 100%; 
-    position: absolute;
+    width: 100%; /* Preenche os 3px da barra branca */
+    position: absolute; /* Volta a obedecer a barra branca */
     top: 0;
     left: 0; 
 }
@@ -64,7 +66,7 @@
     grid-template-columns: 60px 1fr; 
     grid-template-rows: max-content max-content; 
     grid-column-gap: 20px; 
-    padding: 0; /* Mantenha em 0 */
+    padding: 0; 
     position: relative;
     width: 100%;
     height: 350px; 
@@ -72,10 +74,9 @@
 
 .timeline_centre {
     grid-column: 1 / 2;
-    grid-row: 1 / 3;
     display: flex;
     justify-content: center;
-    align-items: flex-start; /* Mantém no topo */
+    align-items: flex-start; 
 }
 
 .timeline_circle {
@@ -83,12 +84,14 @@
     border-radius: 100%;
     width: 15px;
     min-width: 15px;
+    max-width: 15px;
     height: 15px;
     min-height: 15px;
+    max-height: 15px;
     position: sticky;
-    top: 50vh; 
+    top: 160px; /* Trava logo abaixo do menu, alinhado com o texto */
     box-shadow: 0 0 0 8px #2261d6;
-    margin-top: 25px; /* Casando os pixels perfeitos com a data e a linha */
+    margin-top: 10px; /* Garante que nasça perfeitamente alinhado com a data */
 }
 
 .timeline_left {
@@ -96,15 +99,17 @@
     grid-row: 1 / 2;
     display: flex;
     align-items: flex-start;
-    padding-top: 15px; /* Ajuste fino do texto */
+    padding-top: 10px; 
     padding-bottom: 8px;
 }
 
 .timeline_date-text {
-    color: #fff;
+    color: #23317e;
     font-size: 34px;
     font-weight: bold;
     line-height: 1.2;
+    position: sticky;
+    top: 150px; /* Trava o texto na mesma proporção logo abaixo do menu */
 }
 
 /* TEXTO (Fica na Coluna 2, na parte de Baixo) */
@@ -114,19 +119,32 @@
 }
 
 .timeline_text {
-    color: #fff;
+    color: black;
     font-size: 20px;
     font-weight: 500;
     line-height: 1.4;
-    text-align: left;
+    text-align: justify;
+    max-width: 500px;
+}
+
+/* ================== COMPORTAMENTO DE INVERSÃO (OPCIONAL) ================== */
+.timeline_item:nth-child(even) .timeline_date-text {
+    position: sticky;
+    top: 150px;
+}
+.timeline_item:nth-child(even) .timeline_circle {
+    position: sticky;
+    top: 160px;
 }
 
 /* ======================================================== */
+
 .margin-bottom-xlarge { margin-bottom: 56px; }
 .margin-bottom-medium { margin-bottom: 32px; }
 .text-colour-lightgrey { color: #ffffffa6; }
 
 /* ================= MÁSCARAS DE BLUR ===================== */
+
 .timeline_mask-top, .timeline_mask-bottom {
     position: absolute;
     left: 0;
@@ -147,20 +165,27 @@
 }
 
 /* ================= MOBILE ===================== */
+
 @media screen and (max-width: 767px) {
     .timeline_component {
         padding: 0 10px; 
-        padding-top: 10vh; /* Desce um pouco no celular também */
+        padding-top: 0; 
     }
 
-    .timeline_progress, .timeline_progress-bar {
+    .timeline_progress {
         left: 35px; 
+    }
+
+    .timeline_progress-bar {
+        /* No mobile, a barra azul também só precisa preencher o pai (branca) */
+        left: 0; 
+        width: 100%; 
     }
 
     .timeline_item {
         grid-template-columns: 50px 1fr; 
         grid-column-gap: 15px; 
-        height: 350px; /* Mesma altura fixa no celular */
+        height: 350px; 
     }
 
     .timeline_date-text {
@@ -169,5 +194,6 @@
 
     .timeline_text {
         font-size: 16px;
+        width: 250px;
     }
 }
