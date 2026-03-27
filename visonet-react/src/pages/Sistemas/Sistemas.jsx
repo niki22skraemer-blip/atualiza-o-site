@@ -63,7 +63,7 @@ export default function Sistemas() {
       <section className="secao-5">
         <div className="titulos">
           <h1>Nossos Sistemas</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <div className="container-geral">
           <div className="container-sistema">

@@ -33,7 +33,7 @@
 
 .secao-2 .titulo {
   font-size: 25px;
-  color: #252733;
+  color: black;
   text-align: center;
 }
 
@@ -68,7 +68,7 @@
   width: 100%;
   min-width: 0;
   height: 100%;
-  background-image: linear-gradient(to top left, #113886, #2157c4, #1c70be);
+  background-image: linear-gradient(to top left, #25488c, #27498c, #2450a6, #0465bf);
   display: flex;
   border-radius: 20px;
   flex-direction: row;
@@ -181,7 +181,7 @@
 
 .home-secao-3 {
   padding: 40px;
-  background-color: #27498c; /* O azul só será aplicado aqui agora */
+  background-color: #25488c; /* O azul só será aplicado aqui agora */
 }
 
 .home-secao-3 p {

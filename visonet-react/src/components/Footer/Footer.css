@@ -1,5 +1,5 @@
 #footer-container {
-  background-image: linear-gradient(to bottom right, #23317e, #27498c, #2450a6, #0465bf);
+  background-image: linear-gradient(to top, #25488c, #27498c, #2450a6, #0465bf);
   max-width: 100%;
   min-height: 210px;
   margin-top: auto;
@@ -78,6 +78,7 @@
   font-size: 20px;
   font-weight: 800;
   text-align: center;
+  margin-top: 10px;
 }
 
 /* ÍCONES: lado a lado no desktop também */

@@ -28,7 +28,7 @@ header {
 
 .nav-link {
   text-decoration: none;
-  color: #252733;
+  color: black;
   font-weight: 600;
   padding: 8px 0;    /* Padding lateral zero para a barra não sobrar */
   margin: 0 15px;    /* Margem cria o espaço entre as palavras */
@@ -45,12 +45,12 @@ header {
   left: 0;
   width: 0;
   height: 3px;
-  background-color: #23317e;
+  background-color: #0465bf;
   transition: width 0.3s ease;
 }
 
 .nav-link:hover {
-  color: #23317e;
+  color: #0465bf;
 }
 
 .nav-link:hover::after {
@@ -112,12 +112,12 @@ header {
   align-items: center;
   justify-content: center;
   text-decoration: none;
-  color: #23317e;
+  color: #0465bf;
   font-size: 14px;
 }
 
 .submenu-link:hover {
-  color: #23317e;
+  color: #0465bf;
 }
 
 @media (max-width: 768px) {
@@ -155,14 +155,14 @@ header {
 
   .submenu-link {
     display: block;
-    border-left: 3px solid #23317e; /* Borda esquerda */
+    border-left: 3px solid #0465bf; /* Borda esquerda */
     text-decoration: none;
     color: #252733;
     font-size: 16px;
   }
 
   .parent-open {
-    color: #23317e !important;
+    color: #0465bf !important;
   }
 
   .nav-link {

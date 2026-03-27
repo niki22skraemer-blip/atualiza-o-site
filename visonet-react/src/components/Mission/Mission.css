@@ -16,13 +16,12 @@
   z-index: 0;
 }
 
-/* Agrupando mission-card e values-card para terem o mesmo estilo */
 .mission-card, .values-card {
   width: 280px;
   max-width: 280px;
-  height: 160px;
+  height: 60px;
   background-color: white;
-  border-radius: 15px;
+  border-radius: 10px;
 
   display: flex;
   flex-direction: column;
@@ -30,37 +29,32 @@
   box-shadow: 0 2px 15px rgba(53, 55, 61, 0.315);
   transition: height 0.35s ease-in-out;
 
-  overflow: hidden; /* garante que nada vaze */
+  overflow: hidden; 
 }
 
-/* Efeito de aumentar o tamanho no hover para ambos */
 .mission-card:hover, .values-card:hover {
-  height: 410px;
+  height: 300px;
 }
 
 /* ===== IMAGEM (dentro do card) ===== */
 .mission-image {
   max-width: 260px;
-  margin: 0 auto;
-  padding: 12px;
+  margin: 15px; 
+  text-align: center;
+  color: #25488c;
   box-sizing: border-box;
-}
-
-.mission-image img {
-  width: 150px;
-  height: 130px;
-  object-fit: cover;
-  display: block;
 }
 
 /* ===== TEXTO ===== */
 .mission-detail {
-  padding: 15px;
+  padding: 30px;
   text-align: center;
-  color: #23317e;
-  font-weight: bolder;
+  color: black;
+  /* display, align-items, etc... mantidos */
+  display: flex;
+  align-items: center; 
+  justify-content: center;  
 
-  /* começa escondido */
   opacity: 0;
   max-height: 0;
   overflow: hidden;
@@ -68,12 +62,12 @@
 }
 
 .values-detail {
-  padding: 15px;
+  padding: 30px;
   text-align: center;
-  color: #23317e;
-  font-weight: bolder;
-
-  /* começa escondido */
+  color: black;
+  display: flex;
+  align-items: center; 
+  justify-content: center;  
   opacity: 0;
   max-height: 0;
   overflow: hidden;
@@ -118,19 +112,24 @@
   /* Aplica as mesmas larguras e alturas no mobile para ambos */
   .mission-card, .values-card {
     max-width: 340px;
-    height: 160px;
+    height: 70px;
   }
 
   .mission-card:hover, .values-card:hover {
-    height: 390px;
+    height: 260px;
+  }
+
+  .mission-card:hover .mission-detail,
+  .values-card:hover .values-detail {
+    max-height: 210px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
   }
 
   .mission-image {
-    height: 130px;
-    padding: 12px;
-  }
+  max-width: 260px;
+  margin: 10px; 
+}
 
-  .mission-image img {
-    max-width: 300px;
-  }
 }

@@ -32,7 +32,7 @@
     padding: 0 20px;
     display: flex;
     flex-direction: column;
-    padding-top: 0; /* Zerado para não criar espaço antes do 1992 */
+    /* padding-top: 0; Zerado para não criar espaço antes do 1992 */
 }
 
 /* ================== LINHAS DE PROGRESSO ================== */
@@ -41,18 +41,19 @@
     z-index: 1; 
     background-color: rgb(177, 176, 176);
     width: 3px;
-    height: calc(100% - 350px);
     position: absolute;
     left: 50px; 
     transform: translateX(-50%);
-    top: 38px;
+    top: 50px;
     padding-top: 5px;
+    bottom: 400px; /* Isso diz: "pare a linha 200px antes do container acabar" */
 }
 
 .timeline_progress-bar {
     z-index: 2;
-    background: linear-gradient(to bottom, rgb(40, 57, 204), rgb(44, 161, 216));
+    background: linear-gradient(to bottom, rgb(243, 244, 255), #0465BF);
     width: 100%; /* Preenche os 3px da barra branca */
+    height: 100%;
     position: absolute; /* Volta a obedecer a barra branca */
     top: 0;
     left: 0; 
@@ -66,10 +67,12 @@
     grid-template-columns: 60px 1fr; 
     grid-template-rows: max-content max-content; 
     grid-column-gap: 20px; 
-    padding: 0; 
     position: relative;
     width: 100%;
-    height: 350px; 
+    
+    /* AS MUDANÇAS ESTÃO AQUI 👇 */
+    min-height: 350px;    /* Troca o 'height' fixo por 'min-height' */
+    padding-bottom: 80px; /* Cria um respiro exato e padronizado no fim de CADA item */
 }
 
 .timeline_centre {
@@ -90,8 +93,8 @@
     max-height: 15px;
     position: sticky;
     top: 160px; /* Trava logo abaixo do menu, alinhado com o texto */
-    box-shadow: 0 0 0 8px #2261d6;
-    margin-top: 10px; /* Garante que nasça perfeitamente alinhado com a data */
+    box-shadow: 0 0 0 8px #25488c;
+
 }
 
 .timeline_left {
@@ -104,7 +107,7 @@
 }
 
 .timeline_date-text {
-    color: #23317e;
+    color: #25488c;
     font-size: 34px;
     font-weight: bold;
     line-height: 1.2;
@@ -174,18 +177,23 @@
 
     .timeline_progress {
         left: 35px; 
+        bottom: 450px;
     }
 
     .timeline_progress-bar {
         /* No mobile, a barra azul também só precisa preencher o pai (branca) */
         left: 0; 
         width: 100%; 
+        height: 100%;
     }
 
     .timeline_item {
-        grid-template-columns: 50px 1fr; 
-        grid-column-gap: 15px; 
-        height: 350px; 
+        grid-template-columns: 50px 1fr;
+        grid-column-gap: 15px;
+        
+        /* AS MUDANÇAS ESTÃO AQUI 👇 */
+        min-height: 350px; 
+        padding-bottom: 60px; /* Um respiro um pouco menor para telas pequenas */
     }
 
     .timeline_date-text {

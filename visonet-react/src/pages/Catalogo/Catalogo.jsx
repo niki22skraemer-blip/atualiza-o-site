@@ -12,7 +12,7 @@ export default function Catalogo() {
             Apresentando o <br />
             Catálogo de Produtos
           </h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />
         </div>
 
         <p>
@@ -28,7 +28,7 @@ export default function Catalogo() {
       <section className="secao-2">
         <div className="titulos">
           <h1>Como funciona?</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />
         </div>
 
         <p>
@@ -46,7 +46,7 @@ export default function Catalogo() {
       <section className="secao-3">
         <div className="titulos">
           <h1>Entre em contato</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />
         </div>
 
         <div className="fale-conosco">

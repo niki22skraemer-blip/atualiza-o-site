@@ -72,7 +72,7 @@ export default function Sobre() {
       <section className="secao-4">
         <div className="titulos">
           <h1>Entre em contato</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <div className="fale-conosco">
           <div className="conteudo-container">

@@ -22,7 +22,7 @@
   margin: 0;
   padding-top: 90px;
   color: #fff;
-  background: linear-gradient(to bottom, #23317e, #27498c, #2450a6, #0465bf);
+  background: linear-gradient(to bottom, #25488c, #27498c, #2450a6, #0465bf);
   height: 300px;
   display: flex;
   flex-direction: column;
@@ -84,7 +84,7 @@
 
   border-radius: 10px;
   background: rgba(255,255,255,0.95);
-  color: #23317e;
+  color: #25488c;
   text-decoration: none;
 
   font-size: 18px;

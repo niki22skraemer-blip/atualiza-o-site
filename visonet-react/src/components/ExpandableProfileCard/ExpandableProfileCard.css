@@ -54,7 +54,7 @@
 
 .profileCardName {
   margin: 0;
-  color: #23317e;
+  color: #25488c;
   font-size: 20px;
 }
 
@@ -67,7 +67,7 @@
 .profileCardChevron {
   flex: 0 0 auto;
   font-size: 18px;
-  color: #23317e;
+  color: #25488c;
   transition: transform 220ms ease;
 }
 
@@ -113,7 +113,7 @@
 
 .profileCardText {
   margin: 0;
-  color: #111827;
+  color: black;
   line-height: 1.5;
   font-size: 1rem;
 }

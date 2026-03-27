@@ -5,7 +5,7 @@ export default function Section2() {
     <section className="secao-2">
       <div className="titulo">
         <h2>PRINCIPAIS SOLUÇÕES</h2>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />      </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />      </div>
 
       {/* ====== SERVIÇOS ====== */}
       <section className="grupo">

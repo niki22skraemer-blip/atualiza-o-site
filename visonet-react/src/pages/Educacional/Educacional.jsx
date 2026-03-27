@@ -1,11 +1,11 @@
 import usePageCss from "../../hooks/usePageCss";
-import CounterSection from "../../components/CounterSection/CounterSection";
+//import CounterSection from "../../components/CounterSection/CounterSection";
 
-const educCounters = [
+/*const educCounters = [
   { target: 50000, label: "Alunos capacitados", prefix: "+ " },
   { target: 200, label: "Instituições atendidas", prefix: "+ " },
   { target: 6000, label: "Turmas", prefix: "+ " },
-];
+];*/
 
 export default function Educacional() {
   usePageCss("/Abas/Educacional/educacional.css");
@@ -30,12 +30,12 @@ export default function Educacional() {
       </section>
       {/*===================================COUNTER SECTION==================================*/}
 
-      <CounterSection items={educCounters} />
+      {/*<CounterSection items={educCounters} />*/}
       {/* ===================================== SEÇÃO 2 ==================================== */}
       <section className="secao-2">
         <div className="titulos">
           <h1>Apresentando o VISOEDU</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <p>
           Nosso Educacional reúne três simuladores — <b>Exportação</b>, <b>Importação</b> e <b>Drawback Suspensão</b> —
@@ -49,7 +49,7 @@ export default function Educacional() {
       <section className="secao-3">
         <div className="titulos">
           <h1>Por que escolher a Visonet?</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <p>
           Com mais de 30 anos de experiência em Comércio Exterior e TI, e mais de 20 anos de pioneirismo em simuladores
@@ -63,7 +63,7 @@ export default function Educacional() {
       <section className="secao-4">
         <div className="titulos">
           <h1>O que a Visonet oferece?</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <div className="container-poster">
           <div className="poster">
@@ -87,7 +87,7 @@ export default function Educacional() {
 
         <div className="titulos">
           <h1>Como funciona?</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <div className="container-balao">
           <div className="balao">Serviço 100% online</div>
@@ -103,7 +103,7 @@ export default function Educacional() {
       <section className="secao-5">
         <div className="titulos">
           <h1>Para quem é?</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <div className="container-balao-2">
           <div className="balao-2">
@@ -125,7 +125,7 @@ export default function Educacional() {
 
         <div className="titulos">
           <h1>Nossos parceiros:</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <div className="carrossel">
           <div className="carrossel-track">
@@ -191,7 +191,7 @@ export default function Educacional() {
       <section className="secao-6">
         <div className="titulos">
           <h1>Entre em contato</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <div className="fale-conosco">
           <div className="conteudo-container">

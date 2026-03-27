@@ -1,11 +1,11 @@
 import usePageCss from "../../hooks/usePageCss";
-import CounterSection from "../../components/CounterSection/CounterSection.jsx";
+//import CounterSection from "../../components/CounterSection/CounterSection.jsx";
 
-const drawbackCounters = [
+/*const drawbackCounters = [
   { target: 156, label: "Atos Concessórios realizados" },
   { target: 227, label: "Dólares salvos" },
   { target: 30, label: "Anos de experiência" },
-];
+];*/
 
 export default function Drawback() {
   usePageCss("/Abas/Drawback/drawback.css");
@@ -27,13 +27,13 @@ export default function Drawback() {
       </section>
 
       {/* ==================== COUNTER ABAIXO DA SEÇÃO 1 ==================== */}
-      <CounterSection items={drawbackCounters} />
+      {/*<CounterSection items={drawbackCounters} />*/}
 
       {/* ==================== SEÇÃO 2 ==================== */}
       <section className="secao-2">
         <div className="titulos">
           <h1>O que é Drawback?</h1>
-          <hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />
+          <hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />
         </div>
 
         <p>
@@ -48,7 +48,7 @@ export default function Drawback() {
       <section className="secao-3">
         <div className="titulos">
           <h1>Por que escolher a Visonet?</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <p>
           Porque unimos expertise técnica, análise estratégica e atendimento personalizado para oferecer soluções
@@ -61,7 +61,7 @@ export default function Drawback() {
       <section className="secao-4">
         <div className="titulos">
           <h1>O que a Visonet oferece?</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <div className="container-balao">
           <div className="balao">
@@ -94,7 +94,7 @@ export default function Drawback() {
       <section className="para-quem">
         <div className="titulos">
           <h1>Para quem é?</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <p>
           Este conteúdo é para empresas que exportam ou desejam exportar e buscam reduzir custos utilizando os benefícios
@@ -108,7 +108,7 @@ export default function Drawback() {
       <section className="secao-5">
         <div className="titulos">
           <h1>Nossos parceiros:</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <div className="carrossel">
           <div className="carrossel-track">
@@ -173,7 +173,7 @@ export default function Drawback() {
       <section className="secao-6">
         <div className="titulos">
           <h1>Entre em contato</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <div className="fale-conosco">
           <div className="conteudo-container">

@@ -9,7 +9,7 @@ export default function Reintegra() {
       <section className="secao-1">
         <div className="titulos-1">
           <h1>Apresentando o REINTEGRA</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <p>
           O REINTEGRA é um programa instituído pelo Governo Federal com o objetivo de estimular as exportações brasileiras
@@ -29,7 +29,7 @@ export default function Reintegra() {
       <section className="secao-2">
         <div className="titulos">
           <h1>Como funciona?</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <p>
           O REINTEGRA funciona devolvendo às empresas exportadoras uma parte dos tributos acumulados ao longo da cadeia
@@ -46,7 +46,7 @@ export default function Reintegra() {
       <section className="secao-3">
         <div className="titulos">
           <h1>Entre em contato</h1>
-<hr style={{ background: "#23317e", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
+<hr style={{ background: "#0465bf", height: 4, border: 0, width: 200, margin: "20px auto" }} />        </div>
 
         <div className="fale-conosco">
           <div className="conteudo-container">

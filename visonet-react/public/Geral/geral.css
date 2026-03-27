@@ -1,5 +1,5 @@
 /* ================= RESET / BASE ================= */
-@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 html {
   scroll-behavior: smooth;
@@ -8,7 +8,7 @@ html {
 }
 
 body {
-  font-family: "Roboto Condensed", sans-serif;
+  font-family: "Roboto", sans-serif;
   font-size: 16px;
   margin: 0;
   overflow-x: hidden;
@@ -163,7 +163,7 @@ header {
   font-size: 16px;
 }
 
-/* links */
+/* links */ 
 #footer-container a {
   text-decoration: none;
 }

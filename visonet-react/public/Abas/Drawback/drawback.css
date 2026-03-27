@@ -5,7 +5,7 @@ main {
 
 .titulos {
   font-size: 20px;
-  color: #252733;
+  color: black;
   text-align: center;
 }
 
@@ -25,13 +25,7 @@ main {
   justify-content: center;
   align-items: center;
   padding: 60px 20px; /* mantém o interno dela */
-  background-image: linear-gradient(
-    to bottom right,
-    #23317e,
-    #27498c,
-    #2450a6,
-    #0465bf
-  );
+  background-image: linear-gradient(to bottom, #25488c, #27498c, #2450a6, #0465bf);
 }
 
 .secao-1 .titulo-1 {
@@ -113,7 +107,7 @@ main {
   height: 150px;
   padding: 20px;
 
-  background-image: linear-gradient(to top left, #113886, #2157c4, #1c70be);
+  background-image: linear-gradient(to top, #25488c, #27498c, #2450a6, #0465bf);
   border-radius: 15px;
   color: white;
 
@@ -219,7 +213,7 @@ main {
 .secao-6 .fale-conosco {
   padding: 20px;
   border-radius: 20px;
-  background-color: #2157c4;
+  background-color: #0465bf;
   width: min(520px, 90%);
   margin: 0 auto; /* remove variação de espaçamento */
   box-sizing: border-box;
